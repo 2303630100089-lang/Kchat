@@ -1,0 +1,19 @@
+{
+  "name": "super-app-core",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:web": "npm run dev --prefix frontend",
+    "dev:gateway": "npm run dev --prefix api-gateway",
+    "dev:core": "concurrently --kill-others -n \"gateway,auth,user,frontend\" -c \"magenta,cyan,green,blue\" \"npm run dev --prefix api-gateway\" \"npm run dev --prefix services/auth-service\" \"npm run dev --prefix services/user-service\" \"npm run dev --prefix frontend\"",
+    "dev": "concurrently --kill-others -n \"gateway,frontend,adv-dating,adv-food,adv-market,adv-mini,adv-ride,aggr,auth,chat,community,supercomm,dash,dating,discord,fb,food,game,search,hotel,market,mini,money,notif,prod,prof,ride,settings,social,user,snap,pay,ai,adv-inter,analytics,business-dash,cart,group-chat,order,economy,story\" -c \"magenta,blue,yellow,green,cyan,white,gray,magenta,blue,yellow,green,cyan,white,gray,magenta,blue,yellow,green,cyan,white,gray,magenta,blue,yellow,green,cyan,white,gray,magenta,red,yellow,blue,cyan,white,gray,magenta,blue,yellow,green,cyan\" \"npm run dev --prefix api-gateway\" \"npm run dev --prefix frontend\" \"npm run dev --prefix services/advanced-dating-service\" \"npm run dev --prefix services/advanced-food-service\" \"npm run dev --prefix services/advanced-marketplace-service\" \"npm run dev --prefix services/advanced-miniapp-service\" \"npm run dev --prefix services/advanced-ride-service\" \"npm run dev --prefix services/aggregator-service\" \"npm run dev --prefix services/auth-service\" \"npm run dev --prefix services/chat-service\" \"npm run dev --prefix services/community-service\" \"npm run dev --prefix services/super-communication-service\" \"npm run dev --prefix services/dashboard-service\" \"npm run dev --prefix services/dating-service\" \"npm run dev --prefix services/discord-service\" \"npm run dev --prefix services/facebook-service\" \"npm run dev --prefix services/food-service\" \"npm run dev --prefix services/game-service\" \"npm run dev --prefix services/global-search-service\" \"npm run dev --prefix services/hotel-service\" \"npm run dev --prefix services/marketplace-service\" \"npm run dev --prefix services/mini-app-service\" \"npm run dev --prefix services/monetization-service\" \"npm run dev --prefix services/notification-service\" \"npm run dev --prefix services/productivity-service\" \"npm run dev --prefix services/professional-service\" \"npm run dev --prefix services/ride-service\" \"npm run dev --prefix services/settings-service\" \"npm run dev --prefix services/social-service\" \"npm run dev --prefix services/user-service\" \"npm run dev --prefix services/snap-service\" \"npm run dev --prefix services/payment-service\" \"npm run dev --prefix services/ai-service\" \"npm run dev --prefix services/advanced-interactions-service\" \"npm run dev --prefix services/analytics-service\" \"npm run dev --prefix services/business-dashboard-service\" \"npm run dev --prefix services/cart-service\" \"npm run dev --prefix services/group-chat-service\" \"npm run dev --prefix services/order-service\" \"npm run dev --prefix services/economy-service\" \"npm run dev --prefix services/story-service\"",
+    "seed:users:500": "node seed-multiservice-users.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "mongodb-memory-server": "^11.0.1"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "mongoose": "^9.3.1"
+  }
+}

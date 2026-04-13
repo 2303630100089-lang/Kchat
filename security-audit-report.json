@@ -1,0 +1,362 @@
+[
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\api-gateway",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\frontend",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\frontend-core",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\advanced-dating-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\advanced-food-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\advanced-interactions-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\advanced-marketplace-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\advanced-miniapp-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\advanced-ride-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\aggregator-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\ai-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\analytics-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\auth-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\business-dashboard-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\cart-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\chat-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\community-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\dashboard-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\dating-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\developer-platform-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\discord-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\economy-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\facebook-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\food-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\game-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\global-search-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\group-chat-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\hotel-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\marketplace-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\mini-app-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\monetization-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\notification-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  1,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\order-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\payment-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\productivity-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\professional-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\ride-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\settings-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\snap-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\social-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\story-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\super-communication-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\user-activity-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    },
+    {
+        "directory":  "C:\\Users\\krish\\Downloads\\Super-App-Core-main (1)\\Super-App-Core-main\\services\\user-service",
+        "installExitCode":  -1,
+        "auditFixExitCode":  0,
+        "auditExitCode":  0,
+        "high":  0,
+        "critical":  0
+    }
+]
